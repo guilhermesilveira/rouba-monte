@@ -2,6 +2,7 @@
   "name": "rouba-monte",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "audio:generate": "node scripts/generate-audio.mjs",
